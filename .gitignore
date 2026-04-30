@@ -1,0 +1,5 @@
+.codex-deploy/
+.vercel/
+node_modules/
+.env
+.env.*
